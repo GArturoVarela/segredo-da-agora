@@ -4,6 +4,7 @@ title: "O Segredo da Ágora"
 type: software
 version: "1.0"
 date-released: 2026-12-17
+doi: 10.5281/zenodo.25341802
 authors:
   - given-names: Arturo
     family-names: Varela
