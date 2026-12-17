@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Se usar este jogo em aulas, pesquisas ou publicações, cite-o como indicado abaixo."
+title: "O Segredo da Ágora"
+type: software
+version: "1.0"
+date-released: 2026-12-17
+authors:
+  - given-names: Arturo
+    family-names: Varela
+    affiliation: "Universidade do Estado de Minas Gerais (UEMG), Unidade Ubá"
+abstract: >-
+  Jogo educativo de História, em pixel art, ambientado na Ágora de Atenas
+  em 432 a.C. O jogador explora a praça do mercado, o Bouleutério, a Casa
+  da Fonte e a oficina do sapateiro Simão e reúne sete fontes históricas
+  para responder quem podia participar da democracia em Atenas, abordando
+  a cidadania, os metecos, a escravidão e o lugar das mulheres.
+keywords:
+  - ensino de História
+  - jogo educativo
+  - Grécia Antiga
+  - Atenas
+  - democracia ateniense
+  - cidadania
+  - 6º ano do Ensino Fundamental
+license: CC-BY-NC-4.0
+url: "https://garturovarela.github.io/segredo-da-agora/"
+repository-code: "https://github.com/GArturoVarela/segredo-da-agora"
