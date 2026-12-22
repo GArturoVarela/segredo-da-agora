@@ -23,7 +23,7 @@ Para responder, o jogador procura sete fontes históricas: um óstraco, uma clep
 - As fontes têm moldura dourada e uma estrela no diário; as passagens para outros lugares têm setas brancas.
 - O diário guarda o que foi descoberto, com dicas e um glossário ("Palavras de Atenas").
 - O progresso fica salvo no próprio navegador. O botão "Recomeçar" apaga o progresso.
-- Há opções de leitura dos textos em voz alta, de sons, de música e de letra maior (A+).
+- Há opções de leitura dos textos em voz alta, de sons, de música e de letra maior (A+). Na tela cheia, o botão 🎮 mostra ou esconde as setas e o botão E.
 
 ## Uso em sala de aula
 
@@ -51,7 +51,7 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
 
 ## Como citar
 
-VARELA, Arturo. *O Segredo da Ágora*. Versão 1.0. 2026. Jogo educativo. Disponível em: https://garturovarela.github.io/segredo-da-agora/. DOI: 10.5281/zenodo.25341802.
+VARELA, Arturo. *O Segredo da Ágora*. Versão 1.1. 2026. Jogo educativo. Disponível em: https://garturovarela.github.io/segredo-da-agora/. DOI: 10.5281/zenodo.25341802.
 
 ## Licença
 
