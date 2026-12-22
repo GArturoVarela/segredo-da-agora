@@ -10,6 +10,9 @@ Jogo educativo de História, em pixel art, ambientado na Ágora de Atenas no ano
 
 **Jogar:** <https://garturovarela.github.io/segredo-da-agora/>
 
+> ### 🎮 Faço jogos sob encomenda
+> Entre em contato: **(28) 99920-2418**
+
 ## Missão
 
 > Quem podia participar da democracia em Atenas?
@@ -43,7 +46,7 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
   - jonezes, fotografia da Ágora de Atenas (2007), Flickr, sob licença [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br).
 - As pessoas comuns do jogo são fictícias. Os fatos históricos se baseiam na história de Atenas e nas descobertas arqueológicas da Ágora. As falas das figuras históricas foram inspiradas em fontes antigas, como Plutarco, Platão e Xenofonte.
 
-**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/)
+**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/) · Telefone (28) 99920-2418
 
 ## Outros jogos da série
 
